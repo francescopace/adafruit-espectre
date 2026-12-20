@@ -2,11 +2,11 @@
 
 ## ESPectre 3.x
 
-Use the **Adafruit Feather ESP32-S3 Reverse TFT**, a USB-C data cable, Arduino IDE 2.x, and a 2.4 GHz Wi-Fi network. The sketch runs on the Feather without Home Assistant.
+Use the **Adafruit Feather ESP32-S3 Reverse TFT**, a USB-C data cable, Arduino IDE 2.x, and a 2.4 GHz Wi-Fi network. The sketch runs on the Feather without Home Assistant. Arduino IDE can install the libraries and open the example directly.
 
-1. In Boards Manager, install **esp32 by Espressif Systems**. The [upstream example](https://github.com/francescopace/espectre-arduino/tree/3.2.3/examples/FeatherReverseTFT) compiled with Arduino-ESP32 3.3.13 and 4.0.0. Testing on the Feather is pending.
-2. In Library Manager, install **ESPectre** (3.2.3) and **Adafruit ST7735 and ST7789 Library**. Accept the dependencies, including Adafruit GFX. The ESP32 core drives the NeoPixel.
-3. Open **File > Examples > ESPectre > FeatherReverseTFT**. If you downloaded this repository as a ZIP from **Code > Download ZIP**, extract it and open [FeatherReverseTFT/FeatherReverseTFT.ino](../FeatherReverseTFT/FeatherReverseTFT.ino) instead. Both options use the same libraries.
+1. In Boards Manager, install **esp32 by Espressif Systems**. The example compiled with Arduino-ESP32 3.3.13 and 4.0.0. Testing on the Feather is pending.
+2. In Library Manager, install **ESPectre** version **3.2.3** and **Adafruit ST7735 and ST7789 Library**. Accept the dependencies, including Adafruit GFX. The ESP32 core drives the NeoPixel.
+3. Open **File > Examples > ESPectre > FeatherReverseTFT**. If you already have this Adafruit project, you can open the included [FeatherReverseTFT sketch](../FeatherReverseTFT/FeatherReverseTFT.ino) with the same libraries. Keep the two files in the sketch folder together.
 4. Choose **File > Save As** to save a local copy outside the repository. In its [arduino_secrets.h](../FeatherReverseTFT/arduino_secrets.h) tab, set `SECRET_SSID` and `SECRET_PASSWORD`. Keep your credentials private.
 5. Connect the Feather, select **Tools > Board > esp32 > Adafruit Feather ESP32-S3 Reverse TFT** and the board's port, then choose **Sketch > Upload**.
 
