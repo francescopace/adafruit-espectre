@@ -1,6 +1,10 @@
 /**
  * ESPectre Arduino - WiFi CSI Motion Detector
  *
+ * This is the original Adafruit sketch. For ESPectre 3.x, install ESPectre
+ * in Library Manager and open File > Examples > ESPectre > FeatherReverseTFT.
+ * See arduino_espectre/QUICKSTART.md for the display library and Wi-Fi setup.
+ *
  * Standalone motion detector for Adafruit Feather ESP32-S3 Reverse TFT
  * Uses WiFi Channel State Information (CSI) to detect motion through walls
  *

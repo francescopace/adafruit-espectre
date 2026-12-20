@@ -1,5 +1,7 @@
 # ESPectre Arduino - WiFi CSI Motion Detector
 
+For ESPectre 3.x, follow the [FeatherReverseTFT quick start](QUICKSTART.md#espectre-3x). The instructions below cover the original [Adafruit 1.0.0 release](https://github.com/adafruit/espectre/releases/tag/1.0.0), which uses `arduino_espectre.ino` and `config.h`.
+
 Standalone WiFi CSI-based motion detector for **Adafruit Feather ESP32-S3 Reverse TFT**.
 
 Uses the proven ESPectre algorithms (MVS + NBVI) with **97% accuracy** in optimal conditions.

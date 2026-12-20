@@ -7,6 +7,8 @@
 
 # 🛜 ESPectre 👻
 
+**Adafruit Feather ESP32-S3 Reverse TFT** — Follow the [ESPectre 3.x quick start](arduino_espectre/QUICKSTART.md#espectre-3x) to show motion on the display and NeoPixel with the ESPectre Arduino library. The [original Adafruit sketch](arduino_espectre/) remains available for the [Adafruit Learn guide](https://learn.adafruit.com/espectre-human-detector-for-feather).
+
 **Motion detection system based on Wi-Fi spectre analysis (CSI), with native Home Assistant integration via ESPHome.**
 
 > [!TIP]
